@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blobforge"
+version = "0.1.0"
+description = "Content-addressed object storage core: CDC chunking, SHA-256 dedup, Reed-Solomon erasure coding over GF(256), scrub/repair, versioning, multipart, GC"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Vishal Srinivasan" }]
+keywords = ["object-storage", "erasure-coding", "reed-solomon", "deduplication", "content-defined-chunking", "distributed-systems"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
